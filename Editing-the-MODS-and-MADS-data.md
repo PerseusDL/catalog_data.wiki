@@ -1,6 +1,7 @@
 The data in both the MODS and MADS repositories can be edited as needed and currently there is no dedicated workflow in terms of reviewing or editing the data. The files can also be deleted.
 
 While small changes can be made without the need to create a Github issue,  any change to a MODS record that will result in the redirecting of previously published CTS URNs or other major changes in the [CITE Collection Tables](http://catalog.perseus.org/cite-collections/) should be logged as a Github issue for tracking until resolution.
+What's a CITE Collection Table you ask? Go [here](https://github.com/PerseusDL/catalog_data/wiki/The-CITE-Collection-Tables-and-the-Perseus-Catalog) for an explanation.
 
 [Github issues](https://github.com/PerseusDL/catalog_data/issues) have been used to track a variety of things including: requests for new Epidoc editions, the need to remove duplicate versions of authority records or edition records, incorrect work identifiers, catalog display issues, and significant typos in records.
 
