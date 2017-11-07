@@ -17,8 +17,8 @@ There are twenty (!) identifier types in the MODS data:
 1. uri--Uniform resource identifier
 1. ddc--Dewey Decimal Classification
 1. ark--Archival resource key--a URL and persistent identifier (found in only a few records)
-1. manuscript
-1. Perseus
-1. bhl
+1. manuscript--Used in a small number of MODS records to indicate a unique manuscript identifier that was important to the resource description
+1. Perseus--Identifier used to reference Perseus document IDs 
+1. bhl--Bibliographica Hagiographa Latina-another textgroup identifier
 
 A description of the significance of each should follow...
