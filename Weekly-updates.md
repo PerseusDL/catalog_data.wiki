@@ -21,10 +21,11 @@ In the coming week, Alison will review the tickets and classify them so we can g
 # October 27, 2017 (ab)
 My time this week was spent correcting MODS and MADS records that had various data or other issues. I also corresponded with Cliff over email and a silent movie version of Google Hangout and tried my best to answer a number of questions regarding the MODS and MADS records, the CITE Collections table, and how the whole update process works.
 
-# November 3, 2017 (cew)
+# November 3, 2017 
+## (cew)
 This week I studied the Cite-collection tool to get a better understanding of the the cite tables and the role they play. I began a functional outline of the current Catalog, and I worked with Alison to begin to generate use cases for the Catalog more generally -- concentrating for the moment on how it is being used now. I also began to play around with a service-oriented architecture to use in the catalog re-implementation.
 
 A plan is emerging. In the next week to ten days, I will go through the issues Alison has identified as Data Cleanup tasks and knock those off. In the process, I will develop some Schematron validators to help with future work. I will also begin to develop some integration scripts that will update the running catalog app whenever Alison commits a change. And I will continue to outline the functional requirements of the catalog and design a service-oriented architecture to meet them.
 
-# November 3, 2017 (ab)
+## (ab)
 I went through all of the current issues in catalog_data and created a number of labels, a practice I also found very beneficial as it allowed me to close several issues and document a few issues Cliff can begin with for the next potential catalog update.  Otherwise I simply tried to answer Cliff's questions as he had them and me with him again on Friday.
