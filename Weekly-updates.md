@@ -29,3 +29,20 @@ A plan is emerging. In the next week to ten days, I will go through the issues A
 
 ## (ab)
 I went through all of the current issues in catalog_data and created a number of labels, a practice I also found very beneficial as it allowed me to close several issues and document a few issues Cliff can begin with for the next potential catalog update.  Otherwise I simply tried to answer Cliff's questions as he had them and me with him again on Friday.
+
+# November 28, 2017
+## (cew)
+I spent the last two weeks wrestling with issue #102 ("Many duplicate records for epigrams in the Greek Anthology"). In the end, Alison asked me to revert the changes because they broke too many existing URNs, but the exercise allowed me to dig down deep and understand the state of the metadata. Unfortunately, it appears to be pretty severely broken: multiple duplicate records; multiple identifiers; incomplete or missing identifiers; data forks between the MODS and MADS records and the CITE tables; not to mention a troublesome disregard for file-naming conventions throughout the filesystem (lots of file names with spaces and periods in them). Most serious of all, the data model for abstract works, editions, and translations is fundamentally broken, and this has led to some pretty serious abuses of MODS (as well as lots of data duplication).
+
+These discoveries, coupled with my review of the current Catalog application, lead me to think that a fundamental assessment needs to be made now about the best use of the remaining development time on the catalog:
+
+1. Establish actual use cases for the catalog application. The current application is pretty simple from the user's side and needlessly complex on the management side.
+1. Establish actual use cases for the catalog data.
+1. Establish consistent data models. Clearly distinguish abstract works and expressions from specific editions and translations. Establish clear, machine-actionable linkages between works and authors. Harmonize the CITE tables and the MODS/MADS records, and then get rid of one of them.
+
+In the short run, a basic re-implementation of the current catalog app might solve Alison's immediate problems by making it easier for her to modify her records and update the catalog:
+
+1. Back-propagate the CITE table data to the MODS and MADS records.
+1. Write an XML-database-based catalog application that works directly from the actual metadata.
+
+I'd like to work with Alison and James Tauber this week to determine what direction to take.
