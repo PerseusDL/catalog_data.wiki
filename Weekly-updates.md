@@ -46,3 +46,12 @@ In the short run, a basic re-implementation of the current catalog app might sol
 1. Write an XML-database-based catalog application that works directly from the actual metadata.
 
 I'd like to work with Alison and James Tauber this week to determine what direction to take.
+
+# January 5, 2018
+## (cew)
+Brief summary of last month's work:
+
+1. Developed simple eXist-based catalog app for looking searching and browsing MODS and MADS data
+1. Lots of metadata cleanup
+1. Began to work on catalog_pending records
+
